@@ -1,5 +1,8 @@
 # Domain Monitor MCP Server
 
+[![iPythoning/domain-monitor-mcp-server MCP server](https://glama.ai/mcp/servers/iPythoning/domain-monitor-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/iPythoning/domain-monitor-mcp-server)
+[![smithery badge](https://smithery.ai/badge/domain-monitor-mcp-server)](https://smithery.ai/server/domain-monitor-mcp-server)
+
 MCP (Model Context Protocol) server for domain monitoring. Check WHOIS registration expiry via RDAP and SSL/TLS certificate expiry via crt.sh — **zero API keys required**.
 
 ## Tools
