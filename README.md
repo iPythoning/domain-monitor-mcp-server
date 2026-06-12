@@ -98,6 +98,11 @@ npx domain-monitor-mcp-server
 npm install -g domain-monitor-mcp-server
 ```
 
+## Related
+
+- **[Domain Expiry GitHub Action](https://github.com/iPythoning/domain-expiry-action)** — Automated domain expiry monitoring as a CI workflow. Runs on schedule, checks domains, opens GitHub Issues on warnings. Zero config, zero API keys.
+- **[Domain Monitor Client](https://github.com/iPythoning/domain-monitor-client)** — Web dashboard for domain monitoring. Visual overview of all your domains' health status. Export to CSV.
+
 ## Development
 
 ```bash
