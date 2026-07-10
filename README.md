@@ -1,5 +1,9 @@
 # Domain Monitor MCP Server
 
+<!-- bmc:front -->
+<p align="center"><a href="https://buymeacoffee.com/dayongfan"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=dayongfan&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff" alt="Buy me a coffee"></a></p>
+<!-- /bmc:front -->
+
 [![CI](https://github.com/iPythoning/domain-monitor-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/iPythoning/domain-monitor-mcp-server/actions/workflows/ci.yml)
 [![Glama Score](https://glama.ai/mcp/servers/iPythoning/domain-monitor-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/iPythoning/domain-monitor-mcp-server)
 [![smithery badge](https://smithery.ai/badge/domain-monitor-mcp-server)](https://smithery.ai/server/domain-monitor-mcp-server)
@@ -32,6 +36,10 @@ Check WHOIS registration expiry and SSL/TLS certificate expiry for one domain. F
 - `sslIssuer` (string | null): Certificate issuer organization name
 
 **LLM prompting hints**: Use when the user asks a targeted question about one domain — "is example.com expired?", "check github.com SSL", "when does my domain expire?". Prefer `domain_check` over `domain_check_batch` when checking ≤3 domains for readability.
+
+<!-- bmc:middle -->
+<p align="center"><a href="https://buymeacoffee.com/dayongfan"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=dayongfan&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff" alt="Buy me a coffee"></a></p>
+<!-- /bmc:middle -->
 
 ### `domain_check_batch` — Check Multiple Domains
 
@@ -111,6 +119,6 @@ npm run dev     # Watch mode
 npm run build   # Production build
 ```
 
-## Support
-
-[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=dayongfan&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/dayongfan)
+<!-- bmc:end -->
+<p align="center"><a href="https://buymeacoffee.com/dayongfan"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=dayongfan&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff" alt="Buy me a coffee"></a></p>
+<!-- /bmc:end -->
