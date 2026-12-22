@@ -7,7 +7,7 @@
 [![CI](https://github.com/iPythoning/domain-monitor-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/iPythoning/domain-monitor-mcp-server/actions/workflows/ci.yml)
 [![Glama Score](https://glama.ai/mcp/servers/iPythoning/domain-monitor-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/iPythoning/domain-monitor-mcp-server)
 [![smithery badge](https://smithery.ai/badge/domain-monitor-mcp-server)](https://smithery.ai/server/domain-monitor-mcp-server)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT + No Claude](https://img.shields.io/badge/license-MIT%20%2B%20No%20Claude-yellow.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](https://nodejs.org)
 
 MCP (Model Context Protocol) server for domain monitoring. Check WHOIS registration expiry via RDAP and SSL/TLS certificate expiry via crt.sh Certificate Transparency logs — **zero API keys, zero signup required**.
@@ -122,3 +122,7 @@ npm run build   # Production build
 <!-- bmc:end -->
 <p align="center"><a href="https://buymeacoffee.com/dayongfan"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=dayongfan&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff" alt="Buy me a coffee"></a></p>
 <!-- /bmc:end -->
+
+## License
+
+MIT with an additional No-Claude restriction. See [LICENSE](LICENSE). Versions published before this change remain available under the MIT License.
