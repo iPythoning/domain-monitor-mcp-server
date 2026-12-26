@@ -9,6 +9,8 @@
 [![smithery badge](https://smithery.ai/badge/domain-monitor-mcp-server)](https://smithery.ai/server/domain-monitor-mcp-server)
 [![License: MIT + No Claude](https://img.shields.io/badge/license-MIT%20%2B%20No%20Claude-yellow.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](https://nodejs.org)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ipythoning-domain-monitor-mcp-server-48496711/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ipythoning-domain-monitor-mcp-server-48496711)
+
 
 MCP (Model Context Protocol) server for domain monitoring. Check WHOIS registration expiry via RDAP and SSL/TLS certificate expiry via crt.sh Certificate Transparency logs — **zero API keys, zero signup required**.
 
